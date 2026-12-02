@@ -1,0 +1,7 @@
+alert_id,scenario,benign_context,risk_score,rationale
+HLX-01369,sanctions_exposure,None,6,Indirect exposure 11% (+6)
+HLX-01379,ato_drain,None,0,No risk signals above threshold
+HLX-01381,ato_drain,None,12,Large withdrawal within 24h of new device login (+12)
+HLX-01429,ato_drain,None,0,No risk signals above threshold
+HLX-01648,ato_drain,None,0,No risk signals above threshold
+HLX-02033,scam_victim_outflow,None,6,Indirect exposure 10% (+6)
