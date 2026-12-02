@@ -1,0 +1,250 @@
+alert_id,typology,amount_usd,velocity_24h,counterparty_risk,account_age_days,benign_context,ground_truth
+ALT-1001,Rapid Pass-Through / Layering,150138.34,7,0.7,15,None,ESCALATE
+ALT-1002,Rapid Pass-Through / Layering,4153.85,1,0.16,1154,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1003,High-Risk Corridor Wire Spike,60060.64,4,0.16,1326,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1004,Rapid Pass-Through / Layering,14831.55,4,0.22,438,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1005,Account Takeover + Sudden Liquidation,197866.92,9,0.93,79,None,ESCALATE
+ALT-1007,Account Takeover + Sudden Liquidation,53146.4,3,0.34,1562,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1008,Rapid Pass-Through / Layering,66051.21,1,0.48,326,None,FALSE_POSITIVE
+ALT-1009,Account Takeover + Sudden Liquidation,71148.22,2,0.24,549,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1010,Rapid Pass-Through / Layering,15790.08,2,0.13,897,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1011,High-Risk Corridor Wire Spike,71878.14,1,0.16,185,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1012,Structuring / Smurfing Pattern,120997.19,13,0.94,42,None,ESCALATE
+ALT-1013,High-Risk Corridor Wire Spike,34535.26,4,0.12,405,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1014,Account Takeover + Sudden Liquidation,37274.22,5,0.25,569,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1015,Structuring / Smurfing Pattern,46437.95,5,0.7,22,None,ESCALATE
+ALT-1016,Structuring / Smurfing Pattern,33628.07,5,0.55,1203,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1017,Rapid Pass-Through / Layering,11065.07,5,0.43,1694,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1018,Rapid Pass-Through / Layering,14706.17,1,0.53,1593,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1019,High-Risk Corridor Wire Spike,10385.3,3,0.47,1159,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1020,High-Risk Corridor Wire Spike,14989.34,5,0.51,1346,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1021,Structuring / Smurfing Pattern,447739.87,18,0.98,41,None,ESCALATE
+ALT-1022,High-Risk Corridor Wire Spike,424494.37,5,0.68,64,None,ESCALATE
+ALT-1023,Rapid Pass-Through / Layering,45980.97,2,0.11,1093,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1024,Account Takeover + Sudden Liquidation,52150.59,2,0.51,1666,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1025,Account Takeover + Sudden Liquidation,57585.86,3,0.27,1179,None,FALSE_POSITIVE
+ALT-1026,Rapid Pass-Through / Layering,54131.78,4,0.84,31,None,ESCALATE
+ALT-1027,High-Risk Corridor Wire Spike,347067.63,4,0.73,6,None,ESCALATE
+ALT-1028,Account Takeover + Sudden Liquidation,133292.11,14,0.81,71,None,ESCALATE
+ALT-1029,High-Risk Corridor Wire Spike,75178.99,5,0.29,1726,None,FALSE_POSITIVE
+ALT-1030,Structuring / Smurfing Pattern,69103.52,10,0.77,54,None,ESCALATE
+ALT-1031,Structuring / Smurfing Pattern,6023.29,1,0.08,1611,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1032,Rapid Pass-Through / Layering,111545.05,11,0.7,25,None,ESCALATE
+ALT-1033,Account Takeover + Sudden Liquidation,74519.58,1,0.27,1247,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1034,Rapid Pass-Through / Layering,46639.09,1,0.53,1663,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1035,High-Risk Corridor Wire Spike,41693.43,4,0.5,457,None,FALSE_POSITIVE
+ALT-1036,Rapid Pass-Through / Layering,23644.46,4,0.19,1546,None,FALSE_POSITIVE
+ALT-1037,High-Risk Corridor Wire Spike,124053.91,4,0.84,71,None,ESCALATE
+ALT-1038,Rapid Pass-Through / Layering,6273.3,5,0.29,1207,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1039,Rapid Pass-Through / Layering,8189.31,2,0.08,259,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1040,Structuring / Smurfing Pattern,430080.73,7,0.84,7,None,ESCALATE
+ALT-1041,Rapid Pass-Through / Layering,50236.64,5,0.21,654,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1042,Account Takeover + Sudden Liquidation,205082.56,14,0.86,60,None,ESCALATE
+ALT-1043,Account Takeover + Sudden Liquidation,79633.81,1,0.28,1273,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1044,Rapid Pass-Through / Layering,43741.37,2,0.52,260,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1045,Account Takeover + Sudden Liquidation,38088.41,5,0.4,1372,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1046,Account Takeover + Sudden Liquidation,10149.47,2,0.18,339,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1047,Account Takeover + Sudden Liquidation,19087.58,3,0.15,1418,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1048,Structuring / Smurfing Pattern,438212.37,4,0.68,56,None,ESCALATE
+ALT-1049,Account Takeover + Sudden Liquidation,176768.23,6,0.86,35,None,ESCALATE
+ALT-1050,High-Risk Corridor Wire Spike,47565.32,4,0.33,349,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1051,High-Risk Corridor Wire Spike,71188.68,5,0.33,1000,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1052,Rapid Pass-Through / Layering,76564.95,1,0.5,550,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1053,Rapid Pass-Through / Layering,48250.27,4,0.54,1654,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1054,High-Risk Corridor Wire Spike,83013.2,2,0.49,170,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1055,Account Takeover + Sudden Liquidation,35878.05,2,0.18,1732,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1056,Structuring / Smurfing Pattern,73192.54,2,0.15,1062,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1057,Account Takeover + Sudden Liquidation,74255.47,2,0.06,515,None,FALSE_POSITIVE
+ALT-1058,Account Takeover + Sudden Liquidation,56586.44,16,0.74,84,None,ESCALATE
+ALT-1059,Structuring / Smurfing Pattern,71945.71,3,0.52,356,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1060,High-Risk Corridor Wire Spike,83626.47,1,0.1,1009,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1061,Account Takeover + Sudden Liquidation,83683.69,1,0.24,1300,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1062,Account Takeover + Sudden Liquidation,223406.17,12,0.96,70,None,ESCALATE
+ALT-1063,High-Risk Corridor Wire Spike,7342.81,3,0.36,1478,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1064,Account Takeover + Sudden Liquidation,57185.56,3,0.25,725,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1065,High-Risk Corridor Wire Spike,80020.37,2,0.36,736,None,FALSE_POSITIVE
+ALT-1066,Rapid Pass-Through / Layering,19050.25,5,0.35,779,None,FALSE_POSITIVE
+ALT-1067,Structuring / Smurfing Pattern,19344.07,4,0.45,1750,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1068,Rapid Pass-Through / Layering,56931.8,5,0.22,1796,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1069,Account Takeover + Sudden Liquidation,115604.12,4,0.67,62,None,ESCALATE
+ALT-1070,Rapid Pass-Through / Layering,75492.43,5,0.15,1546,None,FALSE_POSITIVE
+ALT-1071,Structuring / Smurfing Pattern,13822.21,1,0.5,1697,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1072,Structuring / Smurfing Pattern,390869.98,15,0.82,8,None,ESCALATE
+ALT-1073,High-Risk Corridor Wire Spike,11633.44,2,0.45,1487,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1074,Structuring / Smurfing Pattern,61559.38,5,0.26,1242,None,FALSE_POSITIVE
+ALT-1075,High-Risk Corridor Wire Spike,41135.32,3,0.43,1425,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1076,Structuring / Smurfing Pattern,24428.89,1,0.41,600,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1077,Account Takeover + Sudden Liquidation,46602.71,2,0.13,904,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1078,High-Risk Corridor Wire Spike,210457.71,12,0.8,9,None,ESCALATE
+ALT-1079,High-Risk Corridor Wire Spike,34021.31,5,0.52,160,None,FALSE_POSITIVE
+ALT-1080,Structuring / Smurfing Pattern,185050.26,16,0.78,55,None,ESCALATE
+ALT-1081,High-Risk Corridor Wire Spike,24290.1,4,0.06,808,None,FALSE_POSITIVE
+ALT-1082,High-Risk Corridor Wire Spike,78281.73,5,0.32,926,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1083,Rapid Pass-Through / Layering,12830.91,4,0.14,652,None,FALSE_POSITIVE
+ALT-1084,Account Takeover + Sudden Liquidation,173714.84,16,0.94,37,None,ESCALATE
+ALT-1085,Structuring / Smurfing Pattern,62267.34,4,0.9,8,None,ESCALATE
+ALT-1086,Account Takeover + Sudden Liquidation,56221.36,14,0.66,5,None,ESCALATE
+ALT-1087,High-Risk Corridor Wire Spike,34272.91,6,0.73,62,None,ESCALATE
+ALT-1088,Rapid Pass-Through / Layering,19700.04,3,0.43,463,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1089,High-Risk Corridor Wire Spike,10526.25,1,0.51,1299,None,FALSE_POSITIVE
+ALT-1090,Structuring / Smurfing Pattern,18060.54,5,0.4,1404,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1091,Rapid Pass-Through / Layering,26682.15,5,0.45,1750,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1092,Account Takeover + Sudden Liquidation,56737.03,1,0.3,818,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1093,Structuring / Smurfing Pattern,10312.5,3,0.37,1061,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1094,Structuring / Smurfing Pattern,262394.77,14,0.74,70,None,ESCALATE
+ALT-1095,Structuring / Smurfing Pattern,70448.84,5,0.18,622,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1096,Account Takeover + Sudden Liquidation,21862.6,4,0.33,1488,None,FALSE_POSITIVE
+ALT-1097,Account Takeover + Sudden Liquidation,412183.54,6,0.81,47,None,ESCALATE
+ALT-1098,Account Takeover + Sudden Liquidation,75006.72,3,0.33,1178,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1099,Rapid Pass-Through / Layering,209924.8,12,0.9,90,None,ESCALATE
+ALT-1100,Structuring / Smurfing Pattern,42483.58,1,0.1,573,None,FALSE_POSITIVE
+ALT-1101,High-Risk Corridor Wire Spike,50059.89,4,0.33,824,None,FALSE_POSITIVE
+ALT-1102,Account Takeover + Sudden Liquidation,39387.73,3,0.18,367,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1103,Account Takeover + Sudden Liquidation,268818.1,16,0.88,26,None,ESCALATE
+ALT-1104,High-Risk Corridor Wire Spike,24587.72,5,0.54,1194,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1105,Rapid Pass-Through / Layering,26236.58,3,0.14,148,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1106,Account Takeover + Sudden Liquidation,49809.34,8,0.88,18,None,ESCALATE
+ALT-1107,Structuring / Smurfing Pattern,30580.76,8,0.8,58,None,ESCALATE
+ALT-1108,Account Takeover + Sudden Liquidation,48376.41,17,0.81,10,None,ESCALATE
+ALT-1109,Structuring / Smurfing Pattern,49681.27,1,0.13,1781,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1110,Rapid Pass-Through / Layering,11390.71,4,0.35,1739,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1111,Structuring / Smurfing Pattern,38467.2,5,0.55,745,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1112,Rapid Pass-Through / Layering,18850.29,2,0.18,286,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1113,High-Risk Corridor Wire Spike,59154.52,4,0.78,90,None,ESCALATE
+ALT-1114,Structuring / Smurfing Pattern,20828.27,3,0.4,1049,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1115,High-Risk Corridor Wire Spike,67283.64,5,0.38,525,None,FALSE_POSITIVE
+ALT-1116,Rapid Pass-Through / Layering,55577.5,3,0.46,266,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1117,High-Risk Corridor Wire Spike,51186.18,5,0.51,1019,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1118,Structuring / Smurfing Pattern,59927.76,3,0.3,1131,None,FALSE_POSITIVE
+ALT-1119,Rapid Pass-Through / Layering,75766.81,3,0.35,172,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1120,High-Risk Corridor Wire Spike,71302.54,5,0.34,162,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1121,Rapid Pass-Through / Layering,16128.43,5,0.38,689,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1122,Structuring / Smurfing Pattern,42559.1,1,0.29,956,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1123,Account Takeover + Sudden Liquidation,73120.71,3,0.26,1134,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1124,Structuring / Smurfing Pattern,47433.07,4,0.09,636,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1125,Rapid Pass-Through / Layering,35248.62,5,0.46,122,None,FALSE_POSITIVE
+ALT-1126,Structuring / Smurfing Pattern,260889.92,13,0.9,82,None,ESCALATE
+ALT-1127,Structuring / Smurfing Pattern,18497.11,5,0.12,709,None,FALSE_POSITIVE
+ALT-1128,Structuring / Smurfing Pattern,467781.8,13,0.91,22,None,ESCALATE
+ALT-1129,Account Takeover + Sudden Liquidation,47612.99,1,0.16,352,None,FALSE_POSITIVE
+ALT-1130,Rapid Pass-Through / Layering,14356.59,3,0.3,679,None,FALSE_POSITIVE
+ALT-1131,Structuring / Smurfing Pattern,21851.53,5,0.12,510,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1132,Rapid Pass-Through / Layering,384452.81,10,0.76,66,None,ESCALATE
+ALT-1133,Account Takeover + Sudden Liquidation,25117.06,3,0.47,1307,None,FALSE_POSITIVE
+ALT-1134,High-Risk Corridor Wire Spike,41942.51,3,0.33,1232,None,FALSE_POSITIVE
+ALT-1135,Structuring / Smurfing Pattern,74111.74,2,0.34,598,None,FALSE_POSITIVE
+ALT-1136,Rapid Pass-Through / Layering,40993.52,4,0.24,1479,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1137,Structuring / Smurfing Pattern,12041.56,5,0.22,325,None,FALSE_POSITIVE
+ALT-1138,Rapid Pass-Through / Layering,39653.49,2,0.25,1460,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1139,Rapid Pass-Through / Layering,82428.5,3,0.36,934,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1140,Account Takeover + Sudden Liquidation,73255.07,4,0.53,1403,None,FALSE_POSITIVE
+ALT-1141,Rapid Pass-Through / Layering,21103.32,3,0.55,1649,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1142,Structuring / Smurfing Pattern,64990.87,1,0.27,1541,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1143,Rapid Pass-Through / Layering,387245.28,8,0.77,57,None,ESCALATE
+ALT-1144,High-Risk Corridor Wire Spike,212483.55,14,0.91,23,None,ESCALATE
+ALT-1145,High-Risk Corridor Wire Spike,421232.02,13,0.88,65,None,ESCALATE
+ALT-1146,High-Risk Corridor Wire Spike,315246.61,11,0.73,3,None,ESCALATE
+ALT-1147,Structuring / Smurfing Pattern,58080.51,2,0.09,827,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1148,Structuring / Smurfing Pattern,39645.79,3,0.15,907,None,FALSE_POSITIVE
+ALT-1149,Rapid Pass-Through / Layering,285224.83,13,0.75,39,None,ESCALATE
+ALT-1150,Rapid Pass-Through / Layering,56462.19,3,0.05,1524,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1151,Structuring / Smurfing Pattern,76895.07,2,0.35,841,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1152,High-Risk Corridor Wire Spike,58093.33,2,0.36,1405,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1153,Account Takeover + Sudden Liquidation,4285.94,3,0.42,304,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1154,Account Takeover + Sudden Liquidation,16165.95,2,0.44,869,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1155,High-Risk Corridor Wire Spike,400233.86,11,0.97,39,None,ESCALATE
+ALT-1156,Account Takeover + Sudden Liquidation,40605.67,1,0.12,582,None,FALSE_POSITIVE
+ALT-1157,Account Takeover + Sudden Liquidation,204531.42,8,0.83,60,None,ESCALATE
+ALT-1158,Account Takeover + Sudden Liquidation,57640.46,5,0.24,1427,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1159,Rapid Pass-Through / Layering,40868.32,5,0.49,1269,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1160,High-Risk Corridor Wire Spike,54556.23,4,0.5,738,None,FALSE_POSITIVE
+ALT-1161,Rapid Pass-Through / Layering,455549.0,8,0.98,16,None,ESCALATE
+ALT-1162,Rapid Pass-Through / Layering,269583.71,10,0.8,87,None,ESCALATE
+ALT-1163,Structuring / Smurfing Pattern,62171.03,4,0.38,1122,None,FALSE_POSITIVE
+ALT-1164,Account Takeover + Sudden Liquidation,193591.13,11,0.8,32,None,ESCALATE
+ALT-1165,Account Takeover + Sudden Liquidation,336984.52,12,0.95,84,None,ESCALATE
+ALT-1166,Account Takeover + Sudden Liquidation,150526.06,5,0.96,60,None,ESCALATE
+ALT-1167,Rapid Pass-Through / Layering,55082.32,5,0.54,223,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1168,High-Risk Corridor Wire Spike,67212.67,2,0.08,1687,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1169,High-Risk Corridor Wire Spike,20955.39,2,0.44,1340,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1170,Account Takeover + Sudden Liquidation,13581.45,2,0.32,1755,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1171,Rapid Pass-Through / Layering,3652.64,1,0.23,1734,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1172,Account Takeover + Sudden Liquidation,145742.22,6,0.89,69,None,ESCALATE
+ALT-1173,Rapid Pass-Through / Layering,41266.54,3,0.31,343,None,FALSE_POSITIVE
+ALT-1174,High-Risk Corridor Wire Spike,5120.98,5,0.2,1437,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1175,Rapid Pass-Through / Layering,72249.43,4,0.39,1124,None,FALSE_POSITIVE
+ALT-1176,Rapid Pass-Through / Layering,28396.34,2,0.08,683,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1177,Structuring / Smurfing Pattern,45801.5,4,0.3,1001,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1178,Rapid Pass-Through / Layering,55851.54,5,0.41,560,None,FALSE_POSITIVE
+ALT-1179,Structuring / Smurfing Pattern,36053.43,4,0.25,1614,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1180,Account Takeover + Sudden Liquidation,57036.51,3,0.53,1526,None,FALSE_POSITIVE
+ALT-1181,Rapid Pass-Through / Layering,63840.78,10,0.68,49,None,ESCALATE
+ALT-1182,High-Risk Corridor Wire Spike,50469.83,5,0.33,1492,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1183,Structuring / Smurfing Pattern,57055.93,4,0.48,1596,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1184,Account Takeover + Sudden Liquidation,30862.46,5,0.3,436,None,FALSE_POSITIVE
+ALT-1185,High-Risk Corridor Wire Spike,30734.52,5,0.23,1681,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1186,High-Risk Corridor Wire Spike,72070.46,5,0.36,1436,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1187,Account Takeover + Sudden Liquidation,149338.03,16,0.75,45,None,ESCALATE
+ALT-1188,Account Takeover + Sudden Liquidation,420787.53,13,0.87,10,None,ESCALATE
+ALT-1189,High-Risk Corridor Wire Spike,82646.16,1,0.42,560,None,FALSE_POSITIVE
+ALT-1190,Structuring / Smurfing Pattern,14643.67,3,0.41,1710,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1191,Rapid Pass-Through / Layering,368268.33,4,0.87,36,None,ESCALATE
+ALT-1192,Structuring / Smurfing Pattern,42052.75,4,0.26,561,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1193,Account Takeover + Sudden Liquidation,25151.08,5,0.29,1486,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1194,Rapid Pass-Through / Layering,472922.77,4,0.65,40,None,ESCALATE
+ALT-1195,High-Risk Corridor Wire Spike,65307.43,3,0.21,135,None,FALSE_POSITIVE
+ALT-1196,Structuring / Smurfing Pattern,197994.39,15,0.73,73,None,ESCALATE
+ALT-1197,Account Takeover + Sudden Liquidation,417102.78,4,0.79,60,None,ESCALATE
+ALT-1198,Rapid Pass-Through / Layering,49575.89,5,0.25,1431,None,FALSE_POSITIVE
+ALT-1199,Account Takeover + Sudden Liquidation,34489.73,9,0.71,81,None,ESCALATE
+ALT-1200,Structuring / Smurfing Pattern,78300.77,1,0.27,336,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1201,Structuring / Smurfing Pattern,45250.87,4,0.49,1647,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1202,High-Risk Corridor Wire Spike,15539.08,5,0.37,1206,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1203,Account Takeover + Sudden Liquidation,81511.65,2,0.17,419,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1204,High-Risk Corridor Wire Spike,94555.75,16,0.87,24,None,ESCALATE
+ALT-1205,Structuring / Smurfing Pattern,48571.91,5,0.27,1276,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1206,Account Takeover + Sudden Liquidation,56070.25,11,0.86,37,None,ESCALATE
+ALT-1207,Rapid Pass-Through / Layering,7694.92,4,0.28,236,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1208,Account Takeover + Sudden Liquidation,418233.77,17,0.68,78,None,ESCALATE
+ALT-1209,Structuring / Smurfing Pattern,47785.42,1,0.27,1778,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1210,Account Takeover + Sudden Liquidation,43364.17,1,0.28,1780,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1211,Rapid Pass-Through / Layering,15908.67,2,0.4,1019,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1212,Account Takeover + Sudden Liquidation,25121.61,4,0.44,1510,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1213,Account Takeover + Sudden Liquidation,68000.21,14,0.78,34,None,ESCALATE
+ALT-1214,High-Risk Corridor Wire Spike,50158.75,2,0.51,755,None,FALSE_POSITIVE
+ALT-1215,High-Risk Corridor Wire Spike,79823.18,3,0.33,1437,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1216,High-Risk Corridor Wire Spike,70718.07,5,0.1,1493,None,FALSE_POSITIVE
+ALT-1217,Account Takeover + Sudden Liquidation,165534.06,7,0.76,64,None,ESCALATE
+ALT-1218,High-Risk Corridor Wire Spike,87592.24,5,0.75,14,None,ESCALATE
+ALT-1219,Rapid Pass-Through / Layering,74678.8,5,0.12,891,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1220,High-Risk Corridor Wire Spike,340244.77,13,0.92,23,None,ESCALATE
+ALT-1221,Structuring / Smurfing Pattern,190756.23,15,0.73,58,None,ESCALATE
+ALT-1222,Account Takeover + Sudden Liquidation,66947.33,2,0.32,753,None,FALSE_POSITIVE
+ALT-1223,High-Risk Corridor Wire Spike,80585.37,4,0.28,697,None,FALSE_POSITIVE
+ALT-1224,Structuring / Smurfing Pattern,69710.42,5,0.12,632,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1225,Structuring / Smurfing Pattern,47804.15,1,0.41,1176,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1226,Account Takeover + Sudden Liquidation,97942.11,11,0.95,20,None,ESCALATE
+ALT-1227,Structuring / Smurfing Pattern,439279.75,17,0.8,46,None,ESCALATE
+ALT-1228,Rapid Pass-Through / Layering,34603.91,3,0.17,287,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1229,High-Risk Corridor Wire Spike,448525.79,17,0.89,44,None,ESCALATE
+ALT-1230,High-Risk Corridor Wire Spike,155530.13,17,0.81,19,None,ESCALATE
+ALT-1231,Structuring / Smurfing Pattern,1938.48,1,0.06,561,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1232,Structuring / Smurfing Pattern,156086.22,8,0.69,32,None,ESCALATE
+ALT-1233,Structuring / Smurfing Pattern,53504.68,1,0.11,1143,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1234,High-Risk Corridor Wire Spike,25821.21,1,0.36,612,None,FALSE_POSITIVE
+ALT-1235,High-Risk Corridor Wire Spike,8648.77,3,0.08,1197,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1236,Structuring / Smurfing Pattern,5135.12,4,0.54,639,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1237,Account Takeover + Sudden Liquidation,30291.01,1,0.44,1625,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1238,High-Risk Corridor Wire Spike,273436.25,17,0.86,89,None,ESCALATE
+ALT-1239,Structuring / Smurfing Pattern,41457.35,2,0.46,249,None,FALSE_POSITIVE
+ALT-1240,Rapid Pass-Through / Layering,5157.82,2,0.49,766,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1241,Structuring / Smurfing Pattern,46843.06,3,0.07,1444,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1242,Account Takeover + Sudden Liquidation,66700.27,3,0.19,1757,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1243,Structuring / Smurfing Pattern,63566.19,4,0.22,502,None,FALSE_POSITIVE
+ALT-1244,Structuring / Smurfing Pattern,68073.79,3,0.45,1609,None,FALSE_POSITIVE
+ALT-1245,Rapid Pass-Through / Layering,84590.7,2,0.32,777,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1246,Rapid Pass-Through / Layering,26185.94,4,0.35,992,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
+ALT-1247,Structuring / Smurfing Pattern,5036.66,3,0.36,1010,Scheduled Vendor Payroll,FALSE_POSITIVE
+ALT-1248,Rapid Pass-Through / Layering,315068.2,9,0.82,88,None,ESCALATE
+ALT-1249,High-Risk Corridor Wire Spike,13422.09,5,0.39,1017,Routine Treasury Sweep,FALSE_POSITIVE
+ALT-1250,High-Risk Corridor Wire Spike,379224.49,9,0.77,74,None,ESCALATE
