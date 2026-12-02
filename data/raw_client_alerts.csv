@@ -4,6 +4,7 @@ ALT-1002,Rapid Pass-Through / Layering,4153.85,1,0.16,1154,Routine Treasury Swee
 ALT-1003,High-Risk Corridor Wire Spike,60060.64,4,0.16,1326,Scheduled Vendor Payroll,FALSE_POSITIVE
 ALT-1004,Rapid Pass-Through / Layering,14831.55,4,0.22,438,Market-Maker Liquidity Rebalance,FALSE_POSITIVE
 ALT-1005,Account Takeover + Sudden Liquidation,197866.92,9,0.93,79,None,ESCALATE
+ALT-1006,Account Takeover + Sudden Liquidation,62432.6,5,0.11,895,Routine Treasury Sweep,FALSE_POSITIVE
 ALT-1007,Account Takeover + Sudden Liquidation,53146.4,3,0.34,1562,Routine Treasury Sweep,FALSE_POSITIVE
 ALT-1008,Rapid Pass-Through / Layering,66051.21,1,0.48,326,None,FALSE_POSITIVE
 ALT-1009,Account Takeover + Sudden Liquidation,71148.22,2,0.24,549,Scheduled Vendor Payroll,FALSE_POSITIVE
